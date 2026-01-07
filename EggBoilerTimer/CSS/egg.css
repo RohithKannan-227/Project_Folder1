@@ -1,0 +1,298 @@
+*{
+    padding: 0px;
+    margin: 0px;
+   
+}
+
+nav{
+    background-color: rgb(240, 183, 26);
+    height: 30px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+nav h1{
+    color: white;
+    text-align: center;    
+}
+
+body{
+    background-color: rgb(243, 201, 85);
+}
+
+main{
+    margin-top: 20px;
+    /*height: 88VH;*/
+    display:flex ;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main .division{
+    border: 1px solid white;
+    width: 250px;
+    margin: auto;
+    background-image: url("../IMAGES/egg.png");
+    background-size: cover;
+}
+
+main .division section{
+    border: 1px solid black;
+    margin: auto;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .division section button{
+    width: 70%;
+    background-color: rgb(238, 203, 106);
+    border: none;
+    outline: none;
+    color: white;
+    margin-top: 20px;
+    padding: 20px;
+    
+}
+main .division section button:hover{
+    box-shadow: 0 0 15px rgb(255, 255, 255);
+
+}
+
+/*this is for omlet*/
+
+.omlet{
+    border: 1px solid black;
+    margin: auto;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../IMAGES/omlet.jpeg");
+    background-size: cover;
+    display: none;
+}
+
+.omlet .one div{
+    width: 35%;
+    position: absolute;
+    right: 0px;
+}
+
+.omlet .one{
+    position: relative;
+    height: 20px;
+    background-color: rgb(238, 203, 106);
+}
+
+.omlet .one button{
+    margin-left: 5px;
+    background-color: red;
+    border: none;
+    outline: none;
+    top: 0px;
+    margin-right: 10px;
+    width: 20px;
+}
+
+.omlet .one button:hover{
+    background-color: rgb(167, 0, 0);
+}
+
+.omlet .two{
+    margin-top: 20px;
+}
+
+.omlet .two div{
+    width: 50%;
+    margin: auto;
+}
+
+.omlet .two div time{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+}
+
+.omlet .three{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.omlet .three div{
+    width: 17%;
+    margin: auto;
+}
+
+.omlet .four{
+    background-color: rgb(238, 203, 106);
+    padding: 10px;
+    color: white;
+}
+
+.omlet .five{
+    margin-top: 10px;
+
+}
+
+.omlet .five div{
+    width: 35%;
+    margin: auto;
+}
+
+/* HALF BOILED */
+
+.Half-Boiled{
+    border: 1px solid black;
+    margin: auto;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../IMAGES/omlet.jpeg");
+    background-size: cover;
+    display: none;
+}
+
+.Half-Boiled .one div{
+    width: 35%;
+    position: absolute;
+    right: 0px;
+}
+
+.Half-Boiled .one{
+    position: relative;
+    height: 20px;
+    background-color: rgb(238, 203, 106);
+}
+
+.Half-Boiled .one button{
+    margin-left: 5px;
+    background-color: red;
+    border: none;
+    outline: none;
+    top: 0px;
+    margin-right: 10px;
+}
+
+.Half-Boiled .one button:hover{
+    background-color: rgb(167, 0, 0);
+}
+
+.Half-Boiled .two{
+    margin-top: 20px;
+}
+
+.Half-Boiled .two div{
+    width: 50%;
+    margin: auto;
+}
+
+.Half-Boiled .two div time{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+}
+
+.Half-Boiled .three{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.Half-Boiled .three div{
+    width: 17%;
+    margin: auto;
+}
+
+.Half-Boiled .four{
+    background-color: rgb(238, 203, 106);
+    padding: 10px;
+    color: white;
+}
+
+.Half-Boiled .five{
+    margin-top: 10px;
+
+}
+
+.Half-Boiled .five div{
+    width: 50%;
+    margin: auto;
+}
+
+/*FULL-BOILED*/
+
+.Full-Boiled{
+    border: 1px solid black;
+    margin: auto;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../IMAGES/omlet.jpeg");
+    background-size: cover;
+    display: none;
+}
+
+.Full-Boiled .one div{
+    width: 35%;
+    position: absolute;
+    right: 0px;
+}
+
+.Full-Boiled .one{
+    position: relative;
+    height: 20px;
+    background-color: rgb(238, 203, 106);
+}
+
+.Full-Boiled .one button{
+    margin-left: 5px;
+    background-color: red;
+    border: none;
+    outline: none;
+    top: 0px;
+    margin-right: 10px;
+}
+
+.Full-Boiled .one button:hover{
+    background-color: rgb(167, 0, 0);
+}
+
+.Full-Boiled .two{
+    margin-top: 20px;
+}
+
+.Full-Boiled .two div{
+    width: 50%;
+    margin: auto;
+}
+
+.Full-Boiled .two div time{
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+}
+
+.Full-Boiled .three{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.Full-Boiled .three div{
+    width: 17%;
+    margin: auto;
+}
+
+.Full-Boiled .four{
+    background-color: rgb(238, 203, 106);
+    padding: 10px;
+    color: white;
+}
+
+.Full-Boiled .five{
+    margin-top: 10px;
+}
+
+.Full-Boiled .five div{
+    width: 50%;
+    margin: auto;
+}
+
+

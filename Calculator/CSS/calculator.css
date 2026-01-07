@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+main{
+    background-color: red;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+}
+
+
+main .container{
+    margin: auto;
+    border: 10px solid brown;
+    width: 250px ;
+    border-radius: 59px;
+}
+
+.inneryellow{
+
+    border-radius: 50px;
+    padding: 10px;
+    background-color: rgb(255, 128, 0);
+}
+
+.inneryellow .brown{
+    width: 100px;
+    height: 40px;
+    margin: auto;
+    margin-right: 5px;
+    display: flex;
+    border-radius: 20px;
+    background-color: brown;
+}
+
+.bg{
+    width: 90%;
+    border-top-left-radius: 20px;
+    height: 50px;
+    border-left: 2px solid white;
+    border-top: 2px solid white;
+}
+
+.inneryellow .bg .brown div{
+    border: 2px solid brown;
+    background-color: rgb(51, 50, 50);
+    height: 40px;
+    width:15.55555555555556px;
+}
+
+.inneryellow .brown .first{
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px;
+}
+
+.inneryellow .brown .last{
+     border-top-right-radius: 20px;
+    border-bottom-right-radius:20px;
+}
+
+.inneryellow .input{
+    padding: 10px;
+}
+
+.inneryellow .input input{
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    background-color: bisque;
+    font-size: 60px;
+    border-radius: 20px;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.3);
+}
+
+.numberpad{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    border-top-left-radius: 20px;
+    border-left: 2px solid white;
+    border-top: 2px solid white;
+    margin-bottom: 20px;
+}
+
+.numberpad button{
+    padding: 20px;
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.3);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.numberpad div{
+    border: none;
+    outline: none;
+}
+
+.numberpad button:hover{
+    background-color: rgb(203, 203, 203);
+    color: white;
+}
+
+.symb{
+    width: 50px;
+}
+
+.Esc{
+    padding: 0px;
+}
+
+.empty{
+    width: 200px;
+    background-color: white;
+    height:200px;
+    margin-top: 0px;
+}

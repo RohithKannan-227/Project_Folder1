@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egg Timer Boiler</title>
+    <link rel="stylesheet" href="../CSS/egg.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Boil Your Egg Soft</h1>
+        </nav>
+    </header>
+    <main>
+
+        <div class="division" id="division">
+            <section>
+                <button onclick="clickme()"><ion-icon name="alarm-outline" class="clock"></ion-icon> Omlet</button>
+                <button onclick="clickhalf()"><ion-icon name="alarm-outline" class="clock"></ion-icon> Half-Boiled</button>
+                <button onclick="clickfull()"><ion-icon name="alarm-outline" class="clock"></ion-icon> Boiled Egg</button>
+            </section>
+        </div>
+
+
+
+        <div class="omlet" id="omlet">
+            <section class="one"><div><a href="#division"><button onclick="meme()">&lt;-</button></a><button onclick="klike()">X</button></div></section>
+            <section class="five"><div>Omlet Timer</div></section>
+            <section class="two"> <div><time id="timeone">03:00</time></div> </section>
+            <section class="three"><div><button onclick="pus()">Pause</button><audio preload="auto" src="../AUDIO/Dua-Lipa-Ft-DaBaby-Levitating-Remix-(TrendyBeatz.com).mp3" id="mine"></audio></div></section>
+            <section class="four"><marquee behavior="" direction="left-right">OMLET READY</marquee></section>
+        </div>
+
+
+        <div class="Half-Boiled" id="Half-Boiled">
+            <section class="one"><div><a href="#division"><button onclick="memee()">&lt;-</button></a><button onclick="klikee()">X</button></div></section>
+            <section class="five"><div>Half-Boiled Timer</div></section>
+            <section class="two"> <div><time id="timetwo">10:00</time></div> </section>
+            <section class="three"><div><button onclick="puss()">Pause</button><audio preload="auto" src="../AUDIO/Dua-Lipa-Ft-DaBaby-Levitating-Remix-(TrendyBeatz.com).mp3" id="minee"></audio></div></section>
+            <section class="four"><marquee behavior="" direction="left-right">HALF-BOILED READY</marquee></section>
+        </div>
+
+        <div class="Full-Boiled" id="Full-Boiled">
+            <section class="one"><div><a href="#division"><button onclick="memeee()" >&lt;-</button></a><button onclick="klikeee()">X</button></div></section>
+            <section class="five"><div>Full-Boiled Timer</div></section>
+            <section class="two"> <div><time id="timethree">00:00</time></div> </section>
+            <section class="three"><div><button onclick="pusss()">Pause</button><audio preload="auto" src="../AUDIO/Dua-Lipa-Ft-DaBaby-Levitating-Remix-(TrendyBeatz.com).mp3" id="mineee"></audio></div></section>
+            <section class="four"><marquee behavior="" direction="left-right">FULL-BOILED READY</marquee></section>
+        </div>
+    </main>
+
+
+
+
+    <script src="../JS/egg.js"></script>
+</body>
+</html>
